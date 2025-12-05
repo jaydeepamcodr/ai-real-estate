@@ -1,0 +1,166 @@
+{
+  "summary": {
+    "total_tests": 26,
+    "passed_tests": 26,
+    "success_rate": 100.0,
+    "timestamp": "2025-12-05T13:16:26.961933"
+  },
+  "detailed_results": [
+    {
+      "test": "API Health Check",
+      "success": true,
+      "details": "Status: 200, Response: {'message': 'Real Estate Chat API'}",
+      "timestamp": "2025-12-05T13:15:46.567426"
+    },
+    {
+      "test": "Chat Start Endpoint",
+      "success": true,
+      "details": "Session ID: 800a1c58-7797-412c-a..., Message length: 63",
+      "timestamp": "2025-12-05T13:15:47.504616"
+    },
+    {
+      "test": "Chat Message: 'Hello...'",
+      "success": true,
+      "details": "Response length: 64, State: type_identification",
+      "timestamp": "2025-12-05T13:15:48.294632"
+    },
+    {
+      "test": "Chat Start Endpoint",
+      "success": true,
+      "details": "Session ID: f50a2a78-1865-4e7a-8..., Message length: 57",
+      "timestamp": "2025-12-05T13:15:49.225703"
+    },
+    {
+      "test": "Chat Message: 'I'm looking to buy a house...'",
+      "success": true,
+      "details": "Response length: 69, State: buyer_name",
+      "timestamp": "2025-12-05T13:15:49.768758"
+    },
+    {
+      "test": "Chat Message: 'John Smith...'",
+      "success": true,
+      "details": "Response length: 62, State: buyer_email",
+      "timestamp": "2025-12-05T13:15:51.303627"
+    },
+    {
+      "test": "Chat Message: 'john.smith@email.com...'",
+      "success": true,
+      "details": "Response length: 76, State: buyer_phone, Expected keywords not found: ['phone']",
+      "timestamp": "2025-12-05T13:15:52.978345"
+    },
+    {
+      "test": "Chat Message: '555-123-4567...'",
+      "success": true,
+      "details": "Response length: 152, State: buyer_location",
+      "timestamp": "2025-12-05T13:15:54.864793"
+    },
+    {
+      "test": "Chat Message: 'Downtown area...'",
+      "success": true,
+      "details": "Response length: 94, State: buyer_price_range",
+      "timestamp": "2025-12-05T13:15:56.529473"
+    },
+    {
+      "test": "Chat Message: '$300,000 to $400,000...'",
+      "success": true,
+      "details": "Response length: 139, State: buyer_features",
+      "timestamp": "2025-12-05T13:15:58.642874"
+    },
+    {
+      "test": "Chat Message: '3 bedrooms, 2 bathrooms...'",
+      "success": true,
+      "details": "Response length: 80, State: buyer_timeline",
+      "timestamp": "2025-12-05T13:16:01.581889"
+    },
+    {
+      "test": "Chat Message: 'Within 6 months...'",
+      "success": true,
+      "details": "Response length: 159, State: buyer_financing",
+      "timestamp": "2025-12-05T13:16:03.578281"
+    },
+    {
+      "test": "Chat Message: 'Pre-approved for mortgage...'",
+      "success": true,
+      "details": "Response length: 148, State: buyer_wishlist",
+      "timestamp": "2025-12-05T13:16:06.511223"
+    },
+    {
+      "test": "Chat Message: 'Pool would be nice...'",
+      "success": true,
+      "details": "Response length: 118, State: finalization",
+      "timestamp": "2025-12-05T13:16:08.731874"
+    },
+    {
+      "test": "Chat Start Endpoint",
+      "success": true,
+      "details": "Session ID: 7c7c3b6b-486e-4f6a-b..., Message length: 57",
+      "timestamp": "2025-12-05T13:16:10.365424"
+    },
+    {
+      "test": "Chat Message: 'I want to sell my home...'",
+      "success": true,
+      "details": "Response length: 81, State: seller_name",
+      "timestamp": "2025-12-05T13:16:10.874478"
+    },
+    {
+      "test": "Chat Message: 'Jane Doe...'",
+      "success": true,
+      "details": "Response length: 46, State: seller_email",
+      "timestamp": "2025-12-05T13:16:12.378609"
+    },
+    {
+      "test": "Chat Message: 'jane.doe@email.com...'",
+      "success": true,
+      "details": "Response length: 59, State: seller_phone",
+      "timestamp": "2025-12-05T13:16:14.063641"
+    },
+    {
+      "test": "Chat Message: '555-987-6543...'",
+      "success": true,
+      "details": "Response length: 78, State: seller_address",
+      "timestamp": "2025-12-05T13:16:15.661658"
+    },
+    {
+      "test": "Chat Message: '123 Main Street...'",
+      "success": true,
+      "details": "Response length: 110, State: seller_property_type",
+      "timestamp": "2025-12-05T13:16:17.539977"
+    },
+    {
+      "test": "Chat Message: 'Single family home...'",
+      "success": true,
+      "details": "Response length: 108, State: seller_timeline",
+      "timestamp": "2025-12-05T13:16:19.294832"
+    },
+    {
+      "test": "Chat Message: 'ASAP...'",
+      "success": true,
+      "details": "Response length: 122, State: seller_features",
+      "timestamp": "2025-12-05T13:16:21.256786"
+    },
+    {
+      "test": "Chat Message: 'Recently renovated kitchen...'",
+      "success": true,
+      "details": "Response length: 153, State: seller_concerns",
+      "timestamp": "2025-12-05T13:16:23.796018"
+    },
+    {
+      "test": "Chat Message: 'None...'",
+      "success": true,
+      "details": "Response length: 105, State: finalization",
+      "timestamp": "2025-12-05T13:16:25.822756"
+    },
+    {
+      "test": "Get Leads",
+      "success": true,
+      "details": "Found 0 leads",
+      "timestamp": "2025-12-05T13:16:26.884100"
+    },
+    {
+      "test": "Get Lead Stats",
+      "success": true,
+      "details": "Stats: {'total': 0, 'buyers': 0, 'sellers': 0, 'new': 0}",
+      "timestamp": "2025-12-05T13:16:26.961058"
+    }
+  ]
+}
